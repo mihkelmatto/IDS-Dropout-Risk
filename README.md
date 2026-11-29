@@ -9,4 +9,4 @@ Our goal is to create a model to predict how academic performance and socioecono
 
 If someone wished to repeat our analysis, they would just need to go through our two homework notebooks.
 
-dataset: https://www.kaggle.com/datasets/mohankrishnathalla/student-academic-performance-and-dropout-risk?resource=download
+Link to the dataset (author Mohan Krishna Thalla): https://www.kaggle.com/datasets/mohankrishnathalla/student-academic-performance-and-dropout-risk?resource=download
